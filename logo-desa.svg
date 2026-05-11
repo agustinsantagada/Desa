@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="DESA Destapaciones logo">
+  <defs>
+    <style>
+      .blue{fill:#064a9b;}
+      .light{fill:#75c7ee;}
+      .gray{fill:#6f737c;}
+      .word{font-family:Montserrat, Arial, Helvetica, sans-serif;font-weight:900;font-style:italic;letter-spacing:-6px;}
+      .sub{font-family:Montserrat, Arial, Helvetica, sans-serif;font-weight:600;letter-spacing:16px;}
+    </style>
+  </defs>
+
+  <!-- Icon -->
+  <g transform="translate(40 28)">
+    <circle cx="142" cy="142" r="126" class="blue"/>
+
+    <!-- White negative wave -->
+    <path fill="#fff" d="M36 135c35-66 94-99 164-83 38 9 66 31 86 63-22-19-47-30-77-32-64-5-116 23-173 52z"/>
+    <path fill="#fff" d="M66 184c28 46 76 71 132 65 36-4 65-20 89-47-14 42-52 76-101 86-73 15-143-29-164-99 15 7 29 8 44-5z"/>
+
+    <!-- Light blue inner wave -->
+    <path class="light" d="M82 188c45-50 94-64 152-41 25 10 43 25 56 42-24 5-48 17-71 35-33 25-67 37-102 28-28-7-45-27-35-64z"/>
+
+    <!-- Inner white curve for wave definition -->
+    <path fill="#fff" d="M68 153c47-48 102-67 165-45 31 11 54 31 70 58-36-38-79-50-130-33-42 14-74 41-105 20z" opacity=".98"/>
+  </g>
+
+  <!-- Text -->
+  <text x="335" y="155" class="blue word" font-size="136">DESA</text>
+  <text x="345" y="258" class="gray sub" font-size="50">DESTAPACIONES</text>
+</svg>

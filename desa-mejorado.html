@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DESA Destapaciones - Soluciones profesionales en plomería y destapaciones. Tecnología de última generación, servicio 24/7, equipos especializados. Contacta ahora.">
+    <meta name="keywords" content="destapaciones, plomería, cloaca, desagotes, video inspección, hidrojet, Buenos Aires, 24/7">
+    <meta name="author" content="DESA Destapaciones">
+    <meta property="og:title" content="DESA Destapaciones - Soluciones Profesionales en Plomería">
+    <meta property="og:description" content="Detectamos y solucionamos problemas hidráulicos sin romper. Tecnología de última generación al servicio de tu hogar y negocio.">
+    <meta property="og:type" content="business.business">
+
+    <!-- SCHEMA MARKUP -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "DESA Destapaciones",
+      "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200",
+      "description": "Soluciones profesionales en destapaciones y plomería con tecnología de última generación",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "AR"
+      },
+      "telephone": "+5491164467599",
+      "sameAs": [
+        "https://wa.me/5491164467599"
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    }
+    </script>
+
+    <title>DESA Destapaciones — Soluciones Profesionales en Plomería 24/7</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --void: #EEF0F5;
+            --deep: #E4E7EF;
+            --layer: #F7F8FC;
+            --glass-bg: rgba(255, 255, 255, 0.52);
+            --glass-bg-hover: rgba(255, 255, 255, 0.72);
+            --glass-border: rgba(30, 60, 120, 0.1);
+            --glass-border-h: rgba(30, 60, 120, 0.22);
+            --glass-shine: rgba(255, 255, 255, 0.8);
+            --primary: #1A56DB;
+            --primary-2: #2563EB;
+            --primary-3: #3B82F6;
+            --primary-glow: rgba(26, 86, 219, 0.18);
+            --accent: #0052A3;
+            --accent-light: #1B6FB8;
+            --text-1: #0D1525;
+            --text-2: #4A5568;
+            --text-3: #A0AABB;
+            --success: #25D366;
+            --warning: #FF9500;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--void);
+            color: var(--text-1);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+        }
+
+        /* ORBS */
+        .orbs {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+        }
+
+        .orb-1 {
+            width: 900px;
+            height: 900px;
+            background: radial-gradient(circle, rgba(29, 110, 255, 0.22) 0%, transparent 70%);
+            top: -200px;
+            right: -200px;
+            animation: drift1 20s ease-in-out infinite;
+        }
+
+        .orb-2 {
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(0, 163, 224, 0.14) 0%, transparent 70%);
+            bottom: 10%;
+            left: -100px;
+            animation: drift2 26s ease-in-out infinite;
+        }
+
+        @keyframes drift1 {
+            0%, 100% {
+                transform: translate(0, 0);
+            }
+            50% {
+                transform: translate(-60px, 80px);
+            }
+        }
+
+        @keyframes drift2 {
+            0%, 100% {
+                transform: translate(0, 0);
+            }
+            50% {
+                transform: translate(80px, -60px);
+            }
+        }
+
+        /* GLASS */
+        .glass {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(24px) saturate(160%);
+            -webkit-backdrop-filter: blur(24px) saturate(160%);
+        }
+
+        .glass-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(32px) saturate(180%);
+            -webkit-backdrop-filter: blur(32px) saturate(180%);
+            transition: background 0.35s, border-color 0.35s, box-shadow 0.35s, transform 0.35s;
+        }
+
+        .glass-card:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--glass-border-h);
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22), 0 0 0 1px var(--glass-border-h) inset,
+                inset 0 1px 0 var(--glass-shine);
+            transform: translateY(-4px);
+        }
+
+        /* NAV */
+        #nav {
+            position: fixed;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(calc(100% - 32px), 1200px);
+            z-index: 500;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+            padding: 0 6px 0 22px;
+            border-radius: 100px;
+            transition: box-shadow 0.4s, background 0.4s;
+        }
+
+        #nav.raised {
+            box-shadow: 0 8px 60px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--glass-border-h) inset;
+            background: var(--glass-bg-hover);
+        }
+
+        .nav-logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--text-1);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-logo-icon {
+            width: 100px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 32px;
+            flex: 1;
+            justify-content: center;
+            margin: 0 40px;
+        }
+
+        .nav-menu-btn {
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            color: var(--text-1);
+            transition: all 0.25s;
+            position: relative;
+        }
+
+        .nav-menu-btn:hover {
+            color: var(--primary);
+        }
+
+        .nav-menu-btn::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--primary);
+            transform: scaleX(0);
+            transition: transform 0.25s;
+            transform-origin: right;
+        }
+
+        .nav-menu-btn:hover::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        .nav-ctas {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-btn {
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 10px 18px;
+            border-radius: 100px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.25s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-btn-whatsapp {
+            background: var(--success);
+            color: white;
+        }
+
+        .nav-btn-whatsapp:hover {
+            background: #20BA5A;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        .nav-btn-call {
+            background: transparent;
+            color: var(--primary);
+            border: 1px solid var(--glass-border-h);
+        }
+
+        .nav-btn-call:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--primary);
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            padding: 100px 0;
+            text-align: left;
+            z-index: 1;
+            background: linear-gradient(to right, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 50%, transparent 100%),
+                        url('desa_hero_.png') center top/1200px auto no-repeat;
+            background-attachment: fixed;
+            min-height: auto;
+            display: flex;
+            align-items: center;
+            overflow: visible;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        .hero-content {
+            max-width: 550px;
+            margin: 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 16px;
+            color: var(--text-1);
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: var(--text-2);
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            transition: all 0.35s;
+            box-shadow: 0 12px 40px var(--primary-glow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 60px var(--primary-glow);
+        }
+
+        /* SOBRE NOSOTROS */
+        .nosotros-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.05) 100%);
+        }
+
+        .nosotros-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .nosotros-content h2 {
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .nosotros-content .highlight {
+            color: var(--primary);
+        }
+
+        .nosotros-content p {
+            font-size: 16px;
+            color: var(--text-2);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .nosotros-features {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .feature-icon {
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-1);
+            margin-bottom: 4px;
+        }
+
+        .feature-text p {
+            font-size: 13px;
+            color: var(--text-2);
+            margin: 0;
+        }
+
+        .nosotros-image {
+            position: relative;
+            height: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .nosotros-image::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+            opacity: 0.15;
+            z-index: 2;
+        }
+
+        .nosotros-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* SERVICIOS */
+        .servicios-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+        }
+
+        .section-header {
+            max-width: 1200px;
+            margin: 0 auto 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .section-header-left h2 {
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 0;
+            text-align: center;
+        }
+
+        .section-header-left .highlight {
+            color: var(--primary);
+        }
+
+        .section-header-right p {
+            font-size: 16px;
+            color: var(--text-2);
+            line-height: 1.8;
+        }
+
+        .servicios-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 16px;
+            justify-items: center;
+        }
+
+        .servicio-card {
+            padding: 0;
+            border-radius: 16px;
+            text-align: center;
+            cursor: pointer;
+            width: 220px;
+            height: 280px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .servicio-card:hover {
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+        }
+
+        .servicio-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 85px;
+            background: white;
+            z-index: 5;
+        }
+
+        .servicio-icon {
+            font-size: 40px;
+            margin-bottom: 0;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            inset: 0;
+            margin: 0;
+            z-index: 1;
+        }
+
+        .servicio-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.5;
+        }
+
+        .servicio-card h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-1);
+            margin: 0;
+            line-height: 1.3;
+            position: absolute;
+            bottom: 36px;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            padding: 12px 12px 0 12px;
+            text-align: center;
+        }
+
+        .servicio-card p {
+            font-size: 11px;
+            color: var(--text-2);
+            line-height: 1.3;
+            margin: 0;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            padding: 0 12px 12px 12px;
+            text-align: center;
+        }
+
+        /* EQUIPOS GALERÍA */
+        .equipos-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.05) 100%);
+        }
+
+        .equipos-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .equipos-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .equipos-header p {
+            font-size: 16px;
+            color: var(--text-2);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .equipos-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .equipo-card {
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            height: auto;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            background: white;
+            transition: all 0.4s;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .equipo-card:hover {
+            transform: scale(1.05) translateY(-8px);
+            box-shadow: 0 16px 40px rgba(26, 86, 219, 0.3);
+        }
+
+        .equipo-image {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            object-position: center;
+            transition: transform 0.4s;
+            background: #f5f5f5;
+            padding: 20px;
+            box-sizing: border-box;
+            flex-shrink: 0;
+        }
+
+        .equipo-overlay {
+            background: linear-gradient(135deg, rgba(26, 86, 219, 0.95) 0%, rgba(0, 82, 163, 0.95) 100%);
+            display: flex;
+            align-items: flex-start;
+            padding: 24px;
+            opacity: 1;
+            transition: all 0.4s;
+            flex-grow: 1;
+            border-radius: 0 0 16px 16px;
+        }
+
+        .equipo-info {
+            width: 100%;
+        }
+
+        .equipo-info h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .equipo-info p {
+            font-size: 13px;
+            color: rgba(255,255,255,0.9);
+            line-height: 1.6;
+        }
+
+        /* TESTIMONIOS */
+        .testimonios-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+        }
+
+        .testimonios-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .testimonios-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .testimonios-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .testimonio-card {
+            padding: 32px;
+            border-radius: 16px;
+        }
+
+        .testimonio-stars {
+            font-size: 14px;
+            color: var(--warning);
+            margin-bottom: 16px;
+            letter-spacing: 2px;
+        }
+
+        .testimonio-text {
+            font-size: 15px;
+            color: var(--text-2);
+            line-height: 1.8;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+
+        .testimonio-autor {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .testimonio-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .testimonio-data h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-1);
+        }
+
+        .testimonio-data p {
+            font-size: 12px;
+            color: var(--text-3);
+        }
+
+        /* VENTAJAS */
+        .ventajas-section {
+            position: relative;
+            padding: 60px 20px;
+            z-index: 1;
+        }
+
+        .ventajas-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .ventaja-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            padding: 32px 24px;
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            transition: all 0.35s;
+        }
+
+        .ventaja-card:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--glass-border-h);
+            transform: translateY(-4px);
+        }
+
+        .ventaja-icon {
+            font-size: 32px;
+        }
+
+        .ventaja-card h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-1);
+        }
+
+        .ventaja-card p {
+            font-size: 13px;
+            color: var(--text-2);
+            line-height: 1.6;
+        }
+
+        /* BLOG/TIPS */
+        .blog-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.05) 100%);
+        }
+
+        .blog-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .blog-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .blog-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .blog-card {
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            transition: transform 0.4s;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+
+        .blog-content {
+            padding: 24px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            flex-grow: 1;
+        }
+
+        .blog-tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 12px;
+            padding: 4px 8px;
+            background: rgba(26, 86, 219, 0.1);
+            border-radius: 4px;
+        }
+
+        .blog-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-1);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .blog-card p {
+            font-size: 13px;
+            color: var(--text-2);
+            line-height: 1.6;
+        }
+
+        /* PRESUPUESTO */
+        .presupuesto-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+        }
+
+        .presupuesto-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .presupuesto-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .presupuesto-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .presupuesto-header p {
+            font-size: 16px;
+            color: var(--text-2);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-1);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(24px);
+            font-family: inherit;
+            font-size: 14px;
+            color: var(--text-1);
+            transition: all 0.35s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: var(--glass-bg-hover);
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px 32px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+            color: white;
+            border: none;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.35s;
+            box-shadow: 0 12px 40px var(--primary-glow);
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 60px var(--primary-glow);
+        }
+
+        /* CTA */
+        .cta-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .cta-content h2 {
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .cta-content p {
+            font-size: 16px;
+            color: var(--text-2);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .btn-large {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 32px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            transition: all 0.35s;
+        }
+
+        .btn-whatsapp-lg {
+            background: var(--success);
+            color: white;
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp-lg:hover {
+            background: #20BA5A;
+            transform: translateY(-2px);
+            box-shadow: 0 16px 60px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-call-lg {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--text-1);
+        }
+
+        .btn-call-lg:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--primary);
+        }
+
+        /* ZONAS DE COBERTURA */
+        .cobertura-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+        }
+
+        .cobertura-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .cobertura-content h2 {
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .cobertura-content .highlight {
+            color: var(--primary);
+        }
+
+        .cobertura-content p {
+            font-size: 16px;
+            color: var(--text-2);
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .cobertura-highlights {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .cobertura-item {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .cobertura-item-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .cobertura-item-text {
+            font-size: 14px;
+            color: var(--text-2);
+            line-height: 1.6;
+        }
+
+        .cobertura-image {
+            position: relative;
+            height: 500px;
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+            box-shadow: 0 8px 24px rgba(26, 86, 219, 0.2);
+        }
+
+        .cobertura-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* FORMAS DE PAGO */
+        .pagos-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.05) 100%);
+        }
+
+        .pagos-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .pagos-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .pagos-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pagos-categoria {
+            margin-bottom: 50px;
+        }
+
+        .pagos-categoria h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .pagos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 16px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pago-card {
+            background: var(--glass-bg);
+            border: 2px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            transition: all 0.35s;
+            cursor: pointer;
+            min-height: 120px;
+        }
+
+        .pago-card:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--primary);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px var(--primary-glow);
+        }
+
+        .pago-icon {
+            font-size: 36px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f8f8f8;
+            border-radius: 6px;
+            padding: 6px;
+        }
+
+        .pago-icon img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        .pago-card h4 {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-1);
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        /* CONTACTO FOOTER */
+        .contacto-section {
+            position: relative;
+            padding: 80px 20px;
+            z-index: 1;
+        }
+
+        .contacto-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .contacto-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .contacto-header p {
+            font-size: 16px;
+            color: var(--text-2);
+        }
+
+        .contacto-cards {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .contacto-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(32px);
+            -webkit-backdrop-filter: blur(32px);
+            padding: 40px 32px;
+            border-radius: 16px;
+            text-align: center;
+            transition: all 0.35s;
+        }
+
+        .contacto-card:hover {
+            background: var(--glass-bg-hover);
+            border-color: var(--primary);
+            transform: translateY(-4px);
+        }
+
+        .contacto-card-icon {
+            font-size: 40px;
+            margin-bottom: 16px;
+        }
+
+        .contacto-card h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-1);
+            margin-bottom: 12px;
+        }
+
+        .contacto-card a {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            transition: all 0.25s;
+        }
+
+        .contacto-card a:hover {
+            color: var(--primary-2);
+        }
+
+        /* FOOTER */
+        footer {
+            position: relative;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+            z-index: 1;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: var(--text-2);
+            margin-bottom: 8px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hero {
+                padding: 100px 16px 60px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .nosotros-container {
+                grid-template-columns: 1fr;
+            }
+
+            .nosotros-image {
+                height: 300px;
+            }
+
+            .section-header {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .section-header-left h2 {
+                font-size: 28px;
+            }
+
+            .servicios-grid {
+                grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+                gap: 12px;
+            }
+
+            .servicio-card {
+                padding: 16px;
+            }
+
+            .cta-content h2 {
+                font-size: 28px;
+            }
+
+            .contacto-header h2 {
+                font-size: 28px;
+            }
+
+            .ventajas-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn-large {
+                width: 100%;
+            }
+
+            #nav {
+                top: 12px;
+                width: min(calc(100% - 24px), 1200px);
+                height: 52px;
+                padding: 0 4px 0 16px;
+            }
+
+            .nav-btn {
+                padding: 8px 14px;
+                font-size: 11px;
+            }
+
+            .testimonios-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 80px 12px 40px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .btn-primary {
+                padding: 12px 24px;
+                font-size: 12px;
+            }
+
+            .servicios-section {
+                padding: 60px 12px;
+            }
+
+            .servicios-grid {
+                grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+                gap: 10px;
+            }
+
+            .servicio-card {
+                padding: 12px;
+            }
+
+            .servicio-icon {
+                font-size: 28px;
+            }
+
+            .servicio-card h3 {
+                font-size: 12px;
+            }
+
+            .section-header-left h2 {
+                font-size: 24px;
+            }
+
+            .cta-section {
+                padding: 60px 12px;
+            }
+
+            .cta-content h2 {
+                font-size: 24px;
+            }
+
+            .contacto-section {
+                padding: 60px 12px;
+            }
+
+            .contacto-header h2 {
+                font-size: 24px;
+            }
+
+            .contacto-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .contacto-card {
+                padding: 32px 24px;
+            }
+
+            .nav-logo {
+                font-size: 14px;
+            }
+
+            .nav-logo-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 14px;
+            }
+
+            #nav {
+                height: 48px;
+                padding: 0 4px 0 12px;
+            }
+
+            .nav-btn {
+                padding: 6px 12px;
+                font-size: 10px;
+            }
+
+            .presupuesto-container {
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ORBS -->
+    <div class="orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <!-- NAV -->
+    <nav id="nav" class="glass">
+        <a href="#inicio" class="nav-logo">
+            <div class="nav-logo-icon">
+                <img src="desa_destapaciones.png" alt="DESA Destapaciones">
+            </div>
+        </a>
+        <div class="nav-menu">
+            <a href="#nosotros" class="nav-menu-btn">Nosotros</a>
+            <a href="#servicios" class="nav-menu-btn">Servicios</a>
+            <a href="#equipos" class="nav-menu-btn">Trabajos</a>
+            <a href="#contacto" class="nav-menu-btn">Contacto</a>
+        </div>
+        <div class="nav-ctas">
+            <a href="https://wa.me/5491164467599" class="nav-btn nav-btn-whatsapp">
+                <img src="WhatsApp.svg" alt="WhatsApp" style="width: 18px; height: 18px; object-fit: contain;">
+                WhatsApp
+            </a>
+            <a href="tel:+5491164467599" class="nav-btn nav-btn-call">
+                <i class="fas fa-phone"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="eyebrow">Soluciones Profesionales</div>
+                <h1>Destapaciones y<br>Plomería de Excelencia</h1>
+                <p>Detectamos y solucionamos problemas hidráulicos sin romper. Tecnología de última generación al servicio de tu hogar y negocio.</p>
+                <a href="https://wa.me/5491164467599" class="btn-primary">
+                    <i class="fab fa-whatsapp"></i> Solicitar Servicio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="nosotros-section" id="nosotros">
+        <div class="nosotros-container">
+            <div class="nosotros-content">
+                <h2>Sobre <span class="highlight">DESA</span></h2>
+                <p>Con más de 15 años de experiencia en soluciones hidráulicas, DESA se ha posicionado como la empresa referente en destapaciones y plomería profesional en la zona metropolitana.</p>
+
+                <p>Nuestro equipo está compuesto por técnicos especializados certificados, equipados con tecnología de última generación para diagnosticar y resolver cualquier problema sin afectar tu infraestructura.</p>
+
+                <div class="nosotros-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">🎓</div>
+                        <div class="feature-text">
+                            <h4>Personal Certificado</h4>
+                            <p>Técnicos especializados con formación continua</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔬</div>
+                        <div class="feature-text">
+                            <h4>Diagnóstico Preciso</h4>
+                            <p>Video inspección térmica y ultrasónica</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⏱️</div>
+                        <div class="feature-text">
+                            <h4>Atención 24/7</h4>
+                            <p>Disponibles para emergencias en cualquier momento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nosotros-image">
+                <img src="equipo_desa.png" alt="Equipo DESA con tecnología profesional">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="servicios-section" id="servicios">
+        <div class="section-header">
+            <div class="section-header-left">
+                <h2>Nuestros <span class="highlight">Servicios</span></h2>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 60px; max-width: 1000px; margin-left: auto; margin-right: auto; padding: 0 20px;">
+            <p style="font-size: 16px; color: var(--text-2); line-height: 1.8;">Contamos con equipamiento profesional de última generación para diagnosticar y resolver cualquier problema hidráulico de manera rápida y eficiente.</p>
+        </div>
+
+        <div class="servicios-grid">
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="destapacion cloacal con maquinas.png" alt="Destapación Cloaca">
+                </div>
+                <h3>Destapación Cloaca</h3>
+                <p>Máquina profesional de última generación</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="destapacion pluvial hidrojet.png" alt="Destapación Pluvial">
+                </div>
+                <h3>Destapación Pluvial</h3>
+                <p>Hidrojet presión especializado</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="video inspeccion canerias.png" alt="Video Inspección">
+                </div>
+                <h3>Video Inspección</h3>
+                <p>Diagnóstico cañerías en HD</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="desobstruccion con nitrogeno.png" alt="Desobstrucción N₂">
+                </div>
+                <h3>Desobstrucción N₂</h3>
+                <p>Método no invasivo</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="desagote con motobomba.png" alt="Desagotes">
+                </div>
+                <h3>Desagotes</h3>
+                <p>Extracción rápida de agua</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="mantenimiento de graseras.png" alt="Mantenimiento">
+                </div>
+                <h3>Mantenimiento</h3>
+                <p>Limpieza periódica preventiva</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="deteccion de fugas con camara termica.png" alt="Detección Térmica">
+                </div>
+                <h3>Detección Térmica</h3>
+                <p>Localización de fugas</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="deteccion de fugas con ultrasonido.png" alt="Ultrasónica">
+                </div>
+                <h3>Ultrasónica</h3>
+                <p>Fugas invisibles detectadas</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="servicio de plomeria.png" alt="Plomería General">
+                </div>
+                <h3>Plomería General</h3>
+                <p>Soluciones integrales</p>
+            </div>
+            <div class="servicio-card glass-card">
+                <div class="servicio-icon">
+                    <img src="deteccion de fugas con radiofecuencia.png" alt="Emergencias">
+                </div>
+                <h3>Emergencias</h3>
+                <p>Respuesta inmediata 24/7</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EQUIPOS GALERÍA -->
+    <section class="equipos-section" id="equipos">
+        <div class="equipos-header">
+            <h2>Tecnología <span class="highlight">de Última Generación</span></h2>
+            <p>Contamos con los equipos más modernos para diagnósticos precisos y soluciones sin daños</p>
+        </div>
+
+        <div class="equipos-grid">
+            <div class="equipo-card">
+                <img src="desa video destapaciones_.png" alt="Video inspección profesional">
+                <div class="equipo-overlay">
+                    <div class="equipo-info">
+                        <h3>Video Inspección HD</h3>
+                        <p>Cámara de inspección de 1000mm con monitor en tiempo real</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="equipo-card">
+                <img src="desa_desataciones_.png" alt="Máquina destapadora">
+                <div class="equipo-overlay">
+                    <div class="equipo-info">
+                        <h3>Máquina Destapadora</h3>
+                        <p>Potencia 3.5HP para desagotes hasta 100mm</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="equipo-card">
+                <img src="desa hidrojet_.png" alt="Hidrojet presión">
+                <div class="equipo-overlay">
+                    <div class="equipo-info">
+                        <h3>Hidrojet de Presión</h3>
+                        <p>2500 PSI para limpieza profunda sin romper</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VENTAJAS -->
+    <section class="ventajas-section">
+        <div class="ventajas-grid">
+            <div class="ventaja-card">
+                <div class="ventaja-icon">⚙️</div>
+                <h4>Equipos Profesionales</h4>
+                <p>Tecnología de última generación para diagnósticos precisos y confiables.</p>
+            </div>
+            <div class="ventaja-card">
+                <div class="ventaja-icon">👷</div>
+                <h4>Personal Calificado</h4>
+                <p>Técnicos especializados con experiencia en soluciones hidráulicas.</p>
+            </div>
+            <div class="ventaja-card">
+                <div class="ventaja-icon">⚡</div>
+                <h4>Respuesta Rápida</h4>
+                <p>Atención inmediata para resolver tu problema sin demoras.</p>
+            </div>
+            <div class="ventaja-card">
+                <div class="ventaja-icon">✅</div>
+                <h4>Garantía de Servicio</h4>
+                <p>Trabajamos con compromiso y confianza en cada proyecto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonios-section" id="testimonios">
+        <div class="testimonios-header">
+            <h2>Lo Que Dicen Nuestros <span class="highlight">Clientes</span></h2>
+        </div>
+
+        <div class="testimonios-grid">
+            <div class="testimonio-card glass-card">
+                <div class="testimonio-stars">★★★★★</div>
+                <div class="testimonio-text">"Excelente servicio, llegaron en el horario prometido y resolvieron el problema sin hacer daños en las cañerías. Muy profesionales, los recomiendo ampliamente."</div>
+                <div class="testimonio-autor">
+                    <div class="testimonio-avatar">MG</div>
+                    <div class="testimonio-data">
+                        <h4>María González</h4>
+                        <p>Zona Norte</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonio-card glass-card">
+                <div class="testimonio-stars">★★★★★</div>
+                <div class="testimonio-text">"Tenía una fuga invisible que ningún otro técnico pudo detectar. DESA usó su tecnología térmica y la encontró en minutos. Impecable trabajo."</div>
+                <div class="testimonio-autor">
+                    <div class="testimonio-avatar">JR</div>
+                    <div class="testimonio-data">
+                        <h4>Juan Rodríguez</h4>
+                        <p>San Isidro</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonio-card glass-card">
+                <div class="testimonio-stars">★★★★★</div>
+                <div class="testimonio-text">"Para mi negocio necesitaba una solución rápida y confiable. El equipo de DESA fue excepcional, muy responsables y con precios justos."</div>
+                <div class="testimonio-autor">
+                    <div class="testimonio-avatar">LP</div>
+                    <div class="testimonio-data">
+                        <h4>Laura Pérez</h4>
+                        <p>Restaurante</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG/TIPS -->
+    <section class="blog-section" id="blog">
+        <div class="blog-header">
+            <h2>Consejos y Tips de <span class="highlight">Plomería</span></h2>
+            <p>Aprende a mantener tus sistemas hidráulicos en perfecto estado</p>
+        </div>
+
+        <div class="blog-grid">
+            <div class="blog-card">
+                <div class="blog-image">💧</div>
+                <div class="blog-content">
+                    <span class="blog-tag">Mantenimiento</span>
+                    <h3>Cómo Prevenir Obstrucciones en Cañerías</h3>
+                    <p>Descubre las mejores prácticas para evitar problemas comunes y mantener tu sistema de desagote funcionando correctamente.</p>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">🔧</div>
+                <div class="blog-content">
+                    <span class="blog-tag">Reparación</span>
+                    <h3>Señales de Alerta: Cuándo Llamar a un Profesional</h3>
+                    <p>Identifica los síntomas temprano de problemas hidráulicos para evitar daños mayores en tu casa o negocio.</p>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">🚰</div>
+                <div class="blog-content">
+                    <span class="blog-tag">Consejos</span>
+                    <h3>Tecnologías Modernas en Detección de Fugas</h3>
+                    <p>Aprende cómo la detección térmica y ultrasónica ayuda a encontrar fugas invisibles sin dañar tus paredes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRESUPUESTO ONLINE -->
+    <section class="presupuesto-section" id="presupuesto">
+        <div class="presupuesto-container">
+            <div class="presupuesto-header">
+                <h2>Solicita Tu <span class="highlight">Presupuesto</span></h2>
+                <p>Completa el formulario y recibirás una respuesta en menos de 2 horas</p>
+            </div>
+
+            <form id="presupuestoForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono *</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="servicio">Tipo de Servicio *</label>
+                    <select id="servicio" name="servicio" required>
+                        <option value="">Selecciona un servicio</option>
+                        <option value="destapacion-cloaca">Destapación Cloaca</option>
+                        <option value="destapacion-pluvial">Destapación Pluvial</option>
+                        <option value="video-inspeccion">Video Inspección</option>
+                        <option value="desobstruccion">Desobstrucción N₂</option>
+                        <option value="desagotes">Desagotes</option>
+                        <option value="mantenimiento">Mantenimiento</option>
+                        <option value="deteccion-fuga">Detección de Fugas</option>
+                        <option value="plomeria-general">Plomería General</option>
+                        <option value="emergencia">Emergencia</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Describe tu Problema *</label>
+                    <textarea id="descripcion" name="descripcion" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="zona">Zona de Ubicación</label>
+                    <input type="text" id="zona" name="zona" placeholder="Ej: Zona Norte, San Isidro, etc.">
+                </div>
+
+                <button type="submit" class="btn-submit">Solicitar Presupuesto</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ZONAS DE COBERTURA -->
+    <section class="cobertura-section" id="cobertura">
+        <div class="cobertura-container">
+            <div class="cobertura-content">
+                <h2>Nuestras <span class="highlight">Zonas de Cobertura</span></h2>
+
+                <p>Atendemos urgencias en destapaciones las <strong>24 horas</strong>. Nos dedicamos exclusivamente a destapaciones y tenemos siempre disponibilidad para resolver a la brevedad los problemas de cada uno de nuestros clientes, en el mismo día que lo soliciten.</p>
+
+                <p>Trabajamos en todo <strong>Capital Federal</strong>, <strong>Zona Norte</strong>, <strong>Zona Oeste</strong> y <strong>Zona Sur</strong>, abarcando toda la Zona Metropolitana de la Ciudad de Buenos Aires.</p>
+
+                <div class="cobertura-highlights">
+                    <div class="cobertura-item">
+                        <div class="cobertura-item-icon">🏢</div>
+                        <div class="cobertura-item-text"><strong>Particulares:</strong> Viviendas, departamentos, casas</div>
+                    </div>
+                    <div class="cobertura-item">
+                        <div class="cobertura-item-icon">🏗️</div>
+                        <div class="cobertura-item-text"><strong>Edificios:</strong> Administradoras, consorcios</div>
+                    </div>
+                    <div class="cobertura-item">
+                        <div class="cobertura-item-icon">🏭</div>
+                        <div class="cobertura-item-text"><strong>Comercial:</strong> Pymes, fábricas, galpones, industrias</div>
+                    </div>
+                    <div class="cobertura-item">
+                        <div class="cobertura-item-icon">🍽️</div>
+                        <div class="cobertura-item-text"><strong>Gastronómico:</strong> Locales, restaurantes, bares</div>
+                    </div>
+                    <div class="cobertura-item">
+                        <div class="cobertura-item-icon">🎓</div>
+                        <div class="cobertura-item-text"><strong>Instituciones:</strong> Escuelas, estacionamientos</div>
+                    </div>
+                    <div class="cobertura-item">
+                        <div class="cobertura-item-icon">✅</div>
+                        <div class="cobertura-item-text"><strong>Aseguradoras:</strong> Trabajamos con todas</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cobertura-image">
+                <img src="mapa_.png" alt="Mapa de zonas de cobertura DESA">
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMAS DE PAGO -->
+    <section class="pagos-section" id="pagos">
+        <div class="pagos-header">
+            <h2>Formas de <span class="highlight">Pago</span></h2>
+            <p>Aceptamos todas las tarjetas de crédito y débito</p>
+        </div>
+
+        <div class="pagos-container">
+            <!-- TARJETAS DE CRÉDITO -->
+            <div class="pagos-categoria">
+                <h3>💳 Tarjetas de Crédito</h3>
+                <div class="pagos-grid">
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="visa.svg" alt="Visa">
+                        </div>
+                        <h4>Visa</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="mastercard.svg" alt="Mastercard">
+                        </div>
+                        <h4>Mastercard</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="amex.svg" alt="American Express">
+                        </div>
+                        <h4>American Express</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="mercadopago.svg" alt="Mercado Pago" style="display: none;">
+                            <i class="fas fa-wallet" style="color: #3b82f6; font-size: 32px;" id="mercadopago-icon"></i>
+                        </div>
+                        <h4>Mercado Pago</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="tarjeta shopping.webp" alt="Tarjeta Shopping">
+                        </div>
+                        <h4>Tarjeta Shopping</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="Cencosud_logo.svg" alt="Cencosud">
+                        </div>
+                        <h4>Cencosud</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="Nuevo_logo_cabal.gif" alt="Cabal">
+                        </div>
+                        <h4>Cabal</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="tarjeta naranja.png" alt="Naranja">
+                        </div>
+                        <h4>Naranja</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="nativa.png" alt="Nativa">
+                        </div>
+                        <h4>Nativa</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="Argencard_whitebg.svg" alt="Argencard">
+                        </div>
+                        <h4>Argencard</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">💳</div>
+                        <h4>Cordial</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="cordobesa.svg" alt="Cordobesa">
+                        </div>
+                        <h4>Cordobesa</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETAS DE DÉBITO -->
+            <div class="pagos-categoria">
+                <h3>🏦 Tarjetas de Débito</h3>
+                <div class="pagos-grid">
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="visa.svg" alt="Visa Débito">
+                        </div>
+                        <h4>Visa Débito</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="mastercard.svg" alt="Mastercard Débito">
+                        </div>
+                        <h4>Mastercard Débito</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="maestro.svg" alt="Maestro">
+                        </div>
+                        <h4>Maestro</h4>
+                    </div>
+                    <div class="pago-card">
+                        <div class="pago-icon">
+                            <img src="Nuevo_logo_cabal.gif" alt="Cabal Débito">
+                        </div>
+                        <h4>Cabal Débito</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <div class="eyebrow">Contacto Inmediato</div>
+            <h2>¿Tienes un problema de plomería?</h2>
+            <p>Nuestro equipo está disponible 24/7 para resolver cualquier emergencia. Contáctanos ahora mismo.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/5491164467599" class="btn-large btn-whatsapp-lg">
+                    <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+                </a>
+                <a href="tel:+5491164467599" class="btn-large btn-call-lg">
+                    <i class="fas fa-phone"></i> Llamar: 11 6446 7599
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto-section" id="contacto">
+        <div class="contacto-header">
+            <h2>Múltiples Formas de<br><span class="highlight">Contactarnos</span></h2>
+            <p>Elige el canal que prefieras para comunicarte con nosotros</p>
+        </div>
+
+        <div class="contacto-cards">
+            <div class="contacto-card glass-card">
+                <div class="contacto-card-icon">
+                    <img src="WhatsApp.svg" alt="WhatsApp" style="width: 50px; height: 50px; object-fit: contain;">
+                </div>
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/5491164467599">+54 9 11 6446 7599</a>
+                <p style="font-size: 11px; color: var(--text-3); margin-top: 8px;">Mensajes instantáneos</p>
+            </div>
+            <div class="contacto-card glass-card">
+                <div class="contacto-card-icon">☎️</div>
+                <h3>Teléfono</h3>
+                <a href="tel:+5491164467599">11 6446 7599</a>
+                <p style="font-size: 11px; color: var(--text-3); margin-top: 8px;">Llamadas directas</p>
+            </div>
+            <div class="contacto-card glass-card">
+                <div class="contacto-card-icon">📧</div>
+                <h3>Email</h3>
+                <a href="mailto:info@desadesatapaciones.com.ar">info@desadesatapaciones.com.ar</a>
+                <p style="font-size: 11px; color: var(--text-3); margin-top: 8px;">Consultas y presupuestos</p>
+            </div>
+            <div class="contacto-card glass-card">
+                <div class="contacto-card-icon">📍</div>
+                <h3>Oficina</h3>
+                <a href="https://maps.google.com/?q=Joaquin+V+Gonzáles+4425+CABA" target="_blank">Joaquín V. González 4425<br>CABA</a>
+                <p style="font-size: 11px; color: var(--text-3); margin-top: 8px;">Ubicación en mapa</p>
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; font-size: 14px; color: var(--text-2);">
+            <i class="fas fa-info-circle"></i> Disponibles 24/7 para emergencias
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p><strong>DESA Destapaciones</strong> — Soluciones Profesionales en Plomería</p>
+        <p>© 2026 DESA Destapaciones. Todos los derechos reservados.</p>
+        <p style="margin-top: 12px; font-size: 12px;">
+            <i class="fas fa-lock"></i> Sitio seguro - Datos protegidos
+        </p>
+    </footer>
+
+    <script>
+        // NAV scroll effect
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('raised', window.scrollY > 20);
+        }, {passive: true});
+
+        // PRESUPUESTO form handler
+        document.getElementById('presupuestoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formData = {
+                nombre: document.getElementById('nombre').value,
+                email: document.getElementById('email').value,
+                telefono: document.getElementById('telefono').value,
+                servicio: document.getElementById('servicio').value,
+                descripcion: document.getElementById('descripcion').value,
+                zona: document.getElementById('zona').value
+            };
+
+            const mensaje = `Hola DESA, tengo una solicitud de presupuesto:
+
+Nombre: ${formData.nombre}
+Email: ${formData.email}
+Teléfono: ${formData.telefono}
+Servicio: ${formData.servicio}
+Descripción: ${formData.descripcion}
+Zona: ${formData.zona}`;
+
+            const urlEncoded = encodeURIComponent(mensaje);
+            window.location.href = `https://wa.me/5491164467599?text=${urlEncoded}`;
+        });
+
+        // Analytics tracking
+        document.querySelectorAll('a[href^="https://wa.me"], a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                console.log('Contact:', this.href);
+            });
+        });
+    </script>
+</body>
+</html>
